@@ -1,0 +1,48 @@
+<%- include('partials/header') %>
+
+<div class="text-center my-5 py-5">
+    <h1 class="display-4 fw-bold" style="color: #3586ff;">BEON Blog</h1>
+    <p class="lead text-muted col-lg-8 mx-auto">
+        Latest insights on Web3, blockchain, anti-counterfeit technology, and Africa's future of trust.
+    </p>
+
+    <!-- ADD THIS BUTTON HERE -->
+    <a href="/compose" class="btn btn-lg text-white mt-4" 
+       style="background-color: #3586ff; padding: 14px 40px; border-radius: 50px; font-weight: 600; box-shadow: 0 8px 20px rgba(53,134,255,0.4);">
+       Write New Post
+    </a>
+    <!-- END OF BUTTON -->
+</div>
+
+<div class="row g-4">
+    <% if (posts.length === 0) { %>
+        <div class="col-12 text-center py-5">
+            <p class="text-muted fs-4">No posts yet. <a href="/compose" style="color:#3586ff;">Be the first to write!</a></p>
+        </div>
+    <% } else { %>
+        <% posts.forEach(post => { %>
+            <div class="col-lg-4">
+                <div class="card h-100 border-0 shadow-sm" style="border-radius: 16px; overflow: hidden;">
+                    <div class="bg-primary text-white p-4 text-center" style="background: #3586ff !important;">
+                        <h5 class="mb-1"><%= post.title %></h5>
+                        <small><%= post.date %></small>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <p class="text-muted small flex-grow-1"><%= post.excerpt %></p>
+                        <div class="mt-auto">
+                            <a href="/post/<%= post.id %>" class="btn btn-outline-primary btn-sm">Read More</a>
+                            <a href="/edit/<%= post.id %>" class="text-warning small ml-3">Edit</a>
+                            <form action="/delete/<%= post.id %>" method="POST" class="d-inline">
+                                <button type="submit" class="btn btn-link text-danger small p-0 ml-2">Delete</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        <% }) %>
+    <% } %>
+</div>
+
+<div style="height: 200px;"></div>
+
+<%- include('partials/footer') %>

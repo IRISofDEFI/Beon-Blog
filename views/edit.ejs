@@ -1,0 +1,17 @@
+<%- include('partials/header') %>
+
+<div class="col-lg-8 mx-auto">
+    <h2 class="mb-4">Edit Post</h2>
+    <form action="/edit/<%= post.id %>" method="POST">
+        <div class="mb-3">
+            <input type="text" name="title" class="form-control form-control-lg" value="<%= post.title %>" required>
+        </div>
+        <div class="mb-3">
+            <textarea name="content" class="form-control" rows="12" required><%= post.content %></textarea>
+        </div>
+        <button type="submit" class="btn btn-beon text-white btn-lg">Update Post</button>
+        <a href="/" class="btn btn-outline-secondary btn-lg ms-2">Cancel</a>
+    </form>
+</div>
+
+<%- include('partials/footer') %>
