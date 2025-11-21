@@ -1,0 +1,59 @@
+# BEON ∞ Blog
+
+**Live Demo** → https://beon-blog.vercel.app
+
+![BEON Blog Preview](https://res.cloudinary.com/dy7f0pyfm/image/upload/v1736871234/beon-blog-preview.png)
+
+A beautiful, fully functional blog built for the **BEON ∞** Web3 anti-counterfeit project.  
+Created as a Node.js + Express + EJS capstone project, now serving as the official blog for BEON ∞.
+
+## Features
+
+- Create, read, edit, and delete blog posts
+- Gorgeous animated navbar with smooth selector
+- Animated wave footer (exactly the design I fell in love with)
+- Fully responsive – looks perfect on mobile & desktop
+- Clean, modern UI with Poppins typography
+- Zero database – perfect for learning & fast prototyping
+- Ready for future MongoDB integration
+
+## Tech Stack
+
+- **Backend**: Node.js + Express
+- **Templating**: EJS
+- **Styling**: Bootstrap 4 + Custom CSS (animated navbar + wave footer)
+- **Fonts**: Poppins (Google Fonts)
+- **Icons**: Font Awesome
+- **Deployment**: Vercel
+
+## Project Structure 
+beon-blog/
+├── app.js                  # Main server file
+├── views/
+│   ├── partials/
+│   │   ├── header.ejs
+│   │   └── footer.ejs
+│   ├── index.ejs           # Home – list all posts
+│   ├── compose.ejs         # Create new post
+│   ├── post.ejs            # Single post view
+│   └── edit.ejs            # Edit post
+├── public/css/style.css    # All custom styling + wave animation
+└── package.json
+
+
+## Local Development
+
+```bash
+git clone https://github.com/IRISofDEFI/Beon-Blog.git
+cd Beon-Blog
+npm install
+node app.js 
+
+Open http://localhost:3000Deployed On![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)→ https://beon-blog.vercel.appFuture PlansConnect to MongoDB for persistent storage
+Add author profiles & comments
+Dark mode toggle
+Integrate with BEON ∞ main site
+
+AuthorIRISofDEFI – Founder @ BEON ∞
+Fighting counterfeits in Africa with blockchain, one authentic product at a time.Made with love in Africa
+
