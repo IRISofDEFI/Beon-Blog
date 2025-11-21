@@ -49,7 +49,9 @@ cd Beon-Blog
 npm install
 node app.js 
 
-Open http://localhost:3000Deployed On![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)→ https://beon-blog.vercel.appFuture PlansConnect to MongoDB for persistent storage
+Open http://localhost:3000  Deployed On![Vercel (https://beon-blog.vercel.app/)]
+
+PlansConnect to MongoDB for persistent storage
 Add author profiles & comments
 Dark mode toggle
 Integrate with BEON ∞ main site
